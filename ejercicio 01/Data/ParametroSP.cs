@@ -2,9 +2,9 @@
 {
     public class ParametroSP
     {
-        string Name
+        public string Name
             { get; set; }   
-        double Valor
+        public object Valor
             { get; set; }   
 
     }

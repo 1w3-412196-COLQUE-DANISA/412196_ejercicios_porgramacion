@@ -29,7 +29,7 @@ namespace Practica01.Data
         
         }
 
-        public DataTable ExecuteSPQuery(string sp)//, List<ParametroSP>? param = null)
+        public DataTable ExecuteSPQuery(string sp, List<ParametroSP>? param = null)
         {
             DataTable dt = new DataTable();
             try
@@ -38,18 +38,17 @@ namespace Practica01.Data
                 var cmd = new SqlCommand(sp, _connection);
                 cmd.CommandType = CommandType.StoredProcedure;
                 cmd.CommandText = sp;
+                if (param != null)
+                {
+                    foreach (ParametroSP p in param)
+                    {
+                        cmd.Parameters.AddWithValue(p.Name, p.Valor);
+                    }
+                }
+
                 dt.Load(cmd.ExecuteReader());
             
 
-                ////if (param != null)
-                //{
-                //    foreach (ParametroSP p in param)
-                //    {
-                //        cmd.Parameters.AddWithValue(p.Name, p.Valor);
-                //    }
-                //}
-
-                //dt.Load(cmd.ExecuteReader());
             }
             catch (SqlException ex)
             {
