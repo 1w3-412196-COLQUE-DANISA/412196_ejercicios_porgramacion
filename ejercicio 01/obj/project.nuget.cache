@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ItOBCmElsE4=",
+  "dgSpecHash": "B/FM81Qv3Is=",
   "success": true,
-  "projectFilePath": "C:\\Users\\danis\\source\\repos\\Practica01\\Practica01.csproj",
+  "projectFilePath": "C:\\Users\\danis\\ejercicios_github\\412196_ejercicios_porgramacion\\ejercicio 01\\Practica01.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\danis\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\danis\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",

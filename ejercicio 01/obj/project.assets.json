@@ -1604,11 +1604,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\danis\\source\\repos\\Practica01\\Practica01.csproj",
+      "projectUniqueName": "C:\\Users\\danis\\ejercicios_github\\412196_ejercicios_porgramacion\\ejercicio 01\\Practica01.csproj",
       "projectName": "Practica01",
-      "projectPath": "C:\\Users\\danis\\source\\repos\\Practica01\\Practica01.csproj",
+      "projectPath": "C:\\Users\\danis\\ejercicios_github\\412196_ejercicios_porgramacion\\ejercicio 01\\Practica01.csproj",
       "packagesPath": "C:\\Users\\danis\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\danis\\source\\repos\\Practica01\\obj\\",
+      "outputPath": "C:\\Users\\danis\\ejercicios_github\\412196_ejercicios_porgramacion\\ejercicio 01\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
